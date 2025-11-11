@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I’m Emily Carron
+I’m a cancer immunologist with expertise in target discovery, functional genomics, and  drug development. My work integrates transcriptomic and functional datasets to identify novel immunotherapy targets and translational biomarkers.  
 
-<!--
-**eccarron11322/eccarron11322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧬 Current Focus
+- RNA-seq and single-cell immune profiling  
+- Pathway and network enrichment for target discovery  
+- Translational bioinformatics for immuno-oncology  
 
+## 🧰 Toolset
+**Languages:** Python, R  
+**Bioinformatics:** DESeq2, clusterProfiler, scanpy, biopython  
+**Visualization:** ggplot2
+
+## 📂 Featured Repositories
+- [RNAseq_TargetDiscovery](#)
+- [ImmuneCell_Profiling](#)
+- [DrugResponse_Analysis](#)
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
